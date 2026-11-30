@@ -23,4 +23,5 @@ I'm a second-year Information Technology student interested in software developm
 
 ### 📫 Connect with me
 - GitHub: [piyushboricha0729-creator](https://github.com/piyushboricha0729-creator)
--
+- Email: piyushboricha0729@gmail.com
+- phone no: 9152565884
