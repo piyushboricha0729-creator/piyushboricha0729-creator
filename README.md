@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Piyush 👋
 
-<!--
-**piyushboricha0729-creator/piyushboricha0729-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Sc. IT Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a second-year Information Technology student interested in software development, cloud computing, DevOps and technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technical Skills
+- Languages: C, C++, Python, Java, JavaScript
+- Web: HTML, CSS
+- Concepts: OOP, Data Structures, DBMS, Computer Networks
+- Tools: Git, GitHub, Linux
+- Exploring: Cloud Computing
+
+### 🚀 Projects
+
+- 💡 [Smart Street Light System](https://github.com/piyushboricha0729-creator/Smart-Street-Light-System)
+- 🅿️ [Smart Parking System](https://github.com/piyushboricha0729-creator/Smart-Parking-System)
+
+### 🎯 Goals
+- Gain practical software development experience
+- Learn DevOps and Cloud technologies
+- Contribute to real-world projects
+
+### 📫 Connect with me
+- GitHub: [piyushboricha0729-creator](https://github.com/piyushboricha0729-creator)
+-
